@@ -1,0 +1,90 @@
+.card {
+    padding: 2rem;
+    border-radius: 24px;
+    text-align: center;
+    max-width: 450px;
+    width: min(90%, 400px);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: auto;
+}
+
+.title {
+    color: var(--primary-dark);
+    font-size: 3.5rem;
+    line-height: 1.2;
+}
+
+.text {
+    font-size: 1.25rem;
+    color: var(--foreground);
+    line-height: 1.5;
+}
+
+.celebration {
+    font-size: 4rem;
+    margin-top: 1rem;
+}
+
+.actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.yesBtn {
+    background: var(--primary);
+    color: white;
+    padding: 0.8rem 2.5rem;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+}
+
+.yesBtn:hover {
+    transform: scale(1.1);
+    background: var(--primary-dark);
+}
+
+.noBtn {
+    background: #666;
+    color: white;
+    padding: 0.8rem 2.5rem;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+@media (max-width: 640px) {
+    .card {
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+
+    .title {
+        font-size: 2.25rem;
+    }
+
+    .text {
+        font-size: 1.1rem;
+    }
+
+    .yesBtn,
+    .noBtn {
+        padding: 0.6rem 1.8rem;
+        font-size: 1.2rem;
+    }
+
+    .celebration {
+        font-size: 2.5rem;
+    }
+}
